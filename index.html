@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <h1>hello, Abubakr</h1>
+        <h4>your Tasks</h4>
+        <div class="todos">
+            
+        </div>
+
+
+        <div class="addPopup" onclick="showPopup()">
+            +
+        </div>
+        <div class="popup">
+            <div class="closePopup" onclick="hidePopup()">
+                x
+            </div>
+            <div class="content">
+                <h4>add Task</h4>
+                <input type="text" onchange="todoText(event)" class="add-todo-input" />
+                <button class="button" onclick="addTask()">
+                    Create Task
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
